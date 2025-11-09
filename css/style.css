@@ -9,12 +9,13 @@ body {
 }
 
 #HeroSection {
-
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 #heroCanvas {
-    height: 500px;
-    width: 500px;
+    display: block;
 }
 
 .selectorItem {
@@ -65,7 +66,7 @@ body {
 .animated-gradient:hover {
   background: radial-gradient(circle at center, #000000, #ff0000, #000000);
   background-size: 200% 200%; /* Make the background larger than the element */
-  animation: gradient-shift 2s linear infinite alternate; // Animate the background position
+  animation: gradient-shift 2s linear infinite alternate; /* Animate the background position */
 }
 
 @keyframes gradient-shift {
