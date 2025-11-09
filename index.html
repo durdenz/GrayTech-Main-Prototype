@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrayTech Prototype</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <div id="HeroSection" class="container heroSection">
+        <canvas id="heroCanvas"></canvas>
+    </div>
+    <div id="MainSection"class="container main">
+        <div class="text">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, molestiae. Veritatis harum reprehenderit odio maxime. Nemo, eligendi est nobis necessitatibus voluptatum qui voluptatem veritatis itaque blanditiis? Doloremque possimus dolorem nobis?
+        </div>
+    </div>
+    <div id="SelectorSection" class="container selectorSection">
+        <div class="row">
+            <div class="col selectorItem lightcycle">
+                column 1
+            </div>
+            <div class="col selectorItem lightcycle">
+                column 2
+            </div>
+            <div class="col selectorItem lightcycle">
+                column 3
+            </div>
+            <div class="col selectorItem lightcycle">
+                column 4
+            </div>
+            <div class="col selectorHalo animated-gradient">
+                <div class="selectorItem">
+                   column 5
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="Footer" class="container footer">Footer</div>
+
+    <!-- Import Map -->
+        <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three/examples/jsm/"
+            }
+        }
+		</script>
+    <!-- JS Dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

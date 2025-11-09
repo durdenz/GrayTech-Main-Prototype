@@ -1,0 +1,88 @@
+* {
+    --random-delay: 1s;
+    color: darkred;
+    background-color: black;
+}
+
+body {
+    font-family: "Sofia", sans-serif;
+}
+
+.heroImg {
+    width: 60vw;
+    background-color: lightgrey;
+}
+
+#HeroSection {
+    background-color: grey  ;
+}
+
+#heroCanvas {
+    height: 500px;
+    width: 500px;
+}
+
+.selectorItem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 8px;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 90%;
+}
+
+.selectorHalo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: black;
+    border-radius: 8px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.lightcycle:hover {
+    animation-name: Lightcycle;
+    animation-duration: 1s;
+    animation-delay: var(--random-delay);
+    animation-timing-function: ease-in;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+@keyframes Lightcycle {
+  0%   {border-top-color:red; border-top-width: 4px}
+  25%  {border-top-width: 2px; border-right-color:red; border-right-width: 4px}
+  50%  {border-right-width: 2px; border-bottom-color:red; border-bottom-width: 4px}
+  75%  {border-bottom-width: 2px; border-left-color:red; border-left-width: 4px}
+  100% {border-color:black; border-width: 2px}
+}
+
+.animated-gradient {
+  background: radial-gradient(circle at center, #000000, #ff0000, #000000);
+  background-size: 200% 200%; /* Make the background larger than the element */
+  animation: gradient-shift 2s linear infinite alternate; /* Animate the background position */
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 0%;
+  }
+  25% {
+    background-position: 100% 0%;
+  }
+  50% {
+    background-position: 100% 100%;
+  }
+  100% {
+    background-position: 0% 100%;
+  }
+}
