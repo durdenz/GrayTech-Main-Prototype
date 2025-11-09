@@ -1,20 +1,15 @@
 * {
-    --random-delay: 1s;
-    color: darkred;
-    background-color: black;
+    --random-delay: 0s;
 }
 
 body {
+    color: lightgray;
+    background-color: black;
     font-family: "Sofia", sans-serif;
 }
 
-.heroImg {
-    width: 60vw;
-    background-color: lightgrey;
-}
-
 #HeroSection {
-    background-color: grey  ;
+
 }
 
 #heroCanvas {
@@ -33,6 +28,7 @@ body {
     margin-left: 10px;
     margin-right: 10px;
     width: 90%;
+    background-color: black;
 }
 
 .selectorHalo {
@@ -66,10 +62,10 @@ body {
   100% {border-color:black; border-width: 2px}
 }
 
-.animated-gradient {
+.animated-gradient:hover {
   background: radial-gradient(circle at center, #000000, #ff0000, #000000);
   background-size: 200% 200%; /* Make the background larger than the element */
-  animation: gradient-shift 2s linear infinite alternate; /* Animate the background position */
+  animation: gradient-shift 2s linear infinite alternate; // Animate the background position
 }
 
 @keyframes gradient-shift {

@@ -11,14 +11,11 @@ root.style.setProperty('--random-delay', Math.random() * 5 + 's');
 const variableValue = window.getComputedStyle(root).getPropertyValue('--random-delay');
 console.log(`--random-delay: ${variableValue}`);
 
+// *******************************
 // Begin ThreeJS Animation Section
 let model, renderer, camera, controls, clock;
 const canvas = document.getElementById('heroCanvas');
 const scene = new THREE.Scene();
-
-// let cameraRotation = 0;
-// const radius = 10; // The distance from the camera to the target
-// const target = new THREE.Vector3(0, 0, 0); // The point to orbit around
 
 init();
 
@@ -99,3 +96,19 @@ function render() {
     controls.update();
     renderer.render( scene, camera );
 }
+
+// End ThreeJS Section
+// ***************************
+
+// ***************************
+// Start GSAP Section
+document.addEventListener("DOMContentLoaded", (event) => {
+  // gsap code here!
+    gsap.to(".halo2", {
+    rotation : 360,
+    duration : 2,
+    repeat: -1,
+    ease: "none",
+    repeatDelay: 0,
+    })
+ });
