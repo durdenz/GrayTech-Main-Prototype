@@ -115,49 +115,58 @@ function render() {
 // ***************************
 // Start Dynamic Content Section
 
-// Handlers for Selected Content
+// SetUp references to Dynamic content selector buttons
 const dcBtn1 = document.getElementById('dcBtn1');
+const dcBtn2 = document.getElementById('dcBtn2');
+const dcBtn3 = document.getElementById('dcBtn3');
+const dcBtn4 = document.getElementById('dcBtn4');
+const dcBtn5 = document.getElementById('dcBtn5');
+
+// On Page Load - Show Initial Dynamic Content
+document.addEventListener("DOMContentLoaded", () => {
+    hideAllDynamicContent();
+    dcBtn1.style.color = 'red';
+    document.getElementById('dcText1').style.display = 'block'; // Make Selected Content Visible
+});
+
+// Handlers for Selected Content
 dcBtn1.addEventListener('click', () => {
     hideAllDynamicContent();
     dcBtn1.style.color = 'red';
     document.getElementById('dcText1').style.display = 'block'; // Make Selected Content Visible
 });
 
- const dcBtn2 = document.getElementById('dcBtn2');
- dcBtn2.addEventListener('click', () => {
+dcBtn2.addEventListener('click', () => {
     hideAllDynamicContent();
     dcBtn2.style.color = 'red';
     document.getElementById('dcText2').style.display = 'block'; // Make Selected Content Visible
- });
+});
 
- const dcBtn3 = document.getElementById('dcBtn3');
-    dcBtn3.addEventListener('click', () => {
+dcBtn3.addEventListener('click', () => {
     hideAllDynamicContent();
     dcBtn3.style.color = 'red';
     document.getElementById('dcText3').style.display = 'block'; // Make Selected Content Visible
- });
+});
 
-const dcBtn4 = document.getElementById('dcBtn4');
-    dcBtn4.addEventListener('click', () => {
+dcBtn4.addEventListener('click', () => {
     hideAllDynamicContent();
     dcBtn4.style.color = 'red';
     document.getElementById('dcText4').style.display = 'block'; // Make Selected Content Visible
- });
+});
 
-const dcBtn5 = document.getElementById('dcBtn5');
 dcBtn5.addEventListener('click', () => {
     hideAllDynamicContent();
     dcBtn5.style.color = 'red';
     document.getElementById('dcText5').style.display = 'block'; // Make Selected Content Visible
- });
+});
 
- // Function to hide all Dynamic Content
- function hideAllDynamicContent() {
+// Function to hide all Dynamic Content
+function hideAllDynamicContent() {
     document.querySelectorAll('.dcText').forEach( el => {
         el.style.display = 'none';
     });
     document.querySelectorAll('.dcBtn').forEach( el => {
         el.style.color = 'lightgray';
     });
- }
+}
  

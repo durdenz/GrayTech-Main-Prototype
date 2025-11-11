@@ -94,6 +94,31 @@ body {
   }
 }
 
+.mainSection {
+    margin-top: 25px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: red;
+    border-radius: 8px;
+    box-shadow: 5px 5px 8px rgba(255, 0, 0, 0.739);
+}
+
+.dcText {
+    display: none; /* Default State at Initialization */
+}
+
+.footer {
+    margin-top: 25px;
+}
+
+.scrollable {
+    width: auto;
+    height: 200px;
+    overflow-y: auto; /* Enable vertical scrolling when content overflows */
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    padding: 10px; /* Add some padding inside the container */
+}
+
 .ubuntu-light {
   font-family: "Ubuntu", sans-serif;
   font-weight: 300;
