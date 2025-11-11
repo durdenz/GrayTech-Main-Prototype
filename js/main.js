@@ -102,13 +102,62 @@ function render() {
 
 // ***************************
 // Start GSAP Section
-document.addEventListener("DOMContentLoaded", (event) => {
-  // gsap code here!
-    gsap.to(".halo2", {
-    rotation : 360,
-    duration : 2,
-    repeat: -1,
-    ease: "none",
-    repeatDelay: 0,
-    })
+//document.addEventListener("DOMContentLoaded", (event) => {
+//     gsap.to(".halo2", {
+//     rotation : 360,
+//     duration : 2,
+//     repeat: -1,
+//     ease: "none",
+//     repeatDelay: 0,
+//     })
+//  });
+
+// ***************************
+// Start Dynamic Content Section
+
+// Handlers for Selected Content
+const dcBtn1 = document.getElementById('dcBtn1');
+dcBtn1.addEventListener('click', () => {
+    hideAllDynamicContent();
+    dcBtn1.style.color = 'red';
+    document.getElementById('dcText1').style.display = 'block'; // Make Selected Content Visible
+});
+
+ const dcBtn2 = document.getElementById('dcBtn2');
+ dcBtn2.addEventListener('click', () => {
+    hideAllDynamicContent();
+    dcBtn2.style.color = 'red';
+    document.getElementById('dcText2').style.display = 'block'; // Make Selected Content Visible
  });
+
+ const dcBtn3 = document.getElementById('dcBtn3');
+    dcBtn3.addEventListener('click', () => {
+    hideAllDynamicContent();
+    dcBtn3.style.color = 'red';
+    document.getElementById('dcText3').style.display = 'block'; // Make Selected Content Visible
+ });
+
+const dcBtn4 = document.getElementById('dcBtn4');
+    dcBtn4.addEventListener('click', () => {
+    hideAllDynamicContent();
+    dcBtn4.style.color = 'red';
+    document.getElementById('dcText4').style.display = 'block'; // Make Selected Content Visible
+ });
+
+const dcBtn5 = document.getElementById('dcBtn5');
+dcBtn5.addEventListener('click', () => {
+    hideAllDynamicContent();
+    dcBtn5.style.color = 'red';
+    document.getElementById('dcText5').style.display = 'block'; // Make Selected Content Visible
+ });
+
+ // Function to hide all Dynamic Content
+ function hideAllDynamicContent() {
+    document.querySelectorAll('.dcText').forEach( el => {
+        el.style.display = 'none';
+    });
+    document.querySelectorAll('.dcBtn').forEach( el => {
+        el.style.color = 'lightgray';
+    });
+ }
+ 
